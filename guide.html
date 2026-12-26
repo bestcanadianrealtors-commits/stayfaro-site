@@ -114,19 +114,23 @@
   <p class="eyebrow" id="reminders">4</p>
   <h2>What Faro says, and when</h2>
   <p>Faro speaks, and the banner shows the details. It works with the app closed.</p>
-  <p><b>First a ring, then the voice.</b> Every spoken reminder opens with a short two-note ring, so you
-    are listening before the first word. The wake-up plays its music instead.</p>
+  <p><b>First a ring, then the voice, twice.</b> Every spoken reminder opens with a short two-note ring, so you
+    are listening before the first word. Then Faro says the notice two times, with a short pause between:
+    once to catch your ear, once to be understood. The wake-up plays its music instead.</p>
+  <p><b>Always by name.</b> Faro says what the notice is about: <i>Meeting with John starts in 10 minutes.</i>
+    When a task is ending it also says what comes next: <i>Deep work ends in 5 minutes. Next: Meeting with John
+    at 3:00 PM.</i> If nothing comes after it that day, it only says the task is ending.</p>
   <table>
     <tr><th>When</th><th>What you hear</th><th>Buttons on the lock screen</th></tr>
     <tr><td>10 minutes before an event starts</td><td>Starts in ten minutes.</td><td>I am on it · Snooze 5</td></tr>
-    <tr><td>11 and 5 minutes before it ends</td><td>Start wrapping up. Move to next.</td><td>Acknowledged</td></tr>
+    <tr><td>11 and 5 minutes before it ends</td><td>Start wrapping up. Then what comes next, by name.</td><td>Acknowledged</td></tr>
     <tr><td>3 minutes after it ends</td><td>Did you finish?</td><td>Yes · Partial · No</td></tr>
     <tr><td>When you have to drive somewhere</td><td>Drive time with live traffic, and when to leave.</td><td>On my way</td></tr>
     <tr><td>A free half hour between tasks</td><td>Which project needs a check-in?</td><td>Acknowledged</td></tr>
     <tr><td>Wind-down, lights out</td><td>Wind-down starts. Lights out now.</td><td>Lights out ✓</td></tr>
     <tr><td>Wake-up</td><td>Music only: a gentle rising melody. No talking.</td><td>I'm up ✓</td></tr>
     <tr><td>09:30 daily</td><td>Clarify. Today's must-dos: … Ten minutes.</td><td></td></tr>
-    <tr><td>Up to three times a day, at times you choose</td><td>Check your calendar. What is on now, and what is next.</td><td></td></tr>
+    <tr><td>Up to three times a day, at times you choose</td><td>Check your calendar. What is on now, and what is next. Silent when nothing is on.</td><td></td></tr>
     <tr><td>Sunday 18:00</td><td>Weekly review. Not skippable.</td><td></td></tr>
     <tr><td>21:00</td><td>Your day: what got finished, what tomorrow opens with.</td><td></td></tr>
   </table>
@@ -135,6 +139,13 @@
     Inside your silent hours the banner comes without the voice. Wind-down and wake-up always speak.
     Each goal can have its own lead time before the start, from 5 to 60 minutes.
   </p>
+  <p><b>With Faro closed.</b> A closed app cannot speak, so on the iPhone Faro keeps each upcoming notice as a
+    small sound file: the ring, then the notice by name, twice. The notification plays it, even with Faro swiped
+    away. Faro makes these files while it is open, so open it once after adding things to your calendar. A notice
+    it has no file for yet plays a short recorded phrase instead (<i>Starts in ten minutes</i>). The iPhone plays
+    these through its ringer, so the silent switch mutes them; Faro left open in the background speaks through
+    the silent switch. <b>Settings → Voice → Names when Faro is closed</b> shows how many are ready and lets you
+    hear one.</p>
   <p><b>Finished early?</b> Tap the task on Today and answer <b>Yes</b> as soon as it is done. Faro then says
     nothing more about that task: no wrap-up warning, and no second <i>Did you finish?</i>. The next task is
     reminded exactly as usual.</p>
@@ -142,7 +153,8 @@
     next, for example: <i>Check your calendar. Next: Client call at 2:30 PM. Then 2 more today.</i> Each
     check has its own ring, so you know which one it is by ear: a rising run of bells, two double knocks,
     and two low bells. Set the times in <b>Settings → Calendar checks</b>, and tap <b>Hear it</b> to listen
-    to each ring. A check with no time is off. There are none on a day off.</p>
+    to each ring. A check with no time is off. There are none on a day off, and a check stays silent when
+    nothing is on and nothing is left that day.</p>
   <div class="callout">
     <p><b>Phone on silent, in a meeting.</b> Faro still speaks, like an alarm clock: with
     <b>Speak through silent mode</b> on in Settings, it stays awake quietly in the background and

@@ -41,7 +41,7 @@
 
 <main>
   <h1>How to use Faro</h1>
-  <p class="meta">Updated 13 October 2026.</p>
+  <p class="meta">Updated 27 December 2026.</p>
   <p class="lede">
     Faro holds you to your own calendar. You put your day on the calendar. Faro speaks up
     before and after each event, asks whether you finished, and keeps a streak for every
@@ -105,7 +105,7 @@
     <li><b>The chapter bar.</b> Day X of 810, the chapter you are in, and when the calendar was last synced. Pull down to sync now.</li>
     <li><b>NOW.</b> The block you are in and the minutes left, or what comes next, or what today added up to.</li>
     <li><b>Wake-up and Bedtime rows.</b> Tap each one when it is done. Wake-up counts until 45 minutes after the alarm. Bedtime counts from three hours before wind-down until lights out. Each has its own streak.</li>
-    <li><b>AWAITING YOUR ANSWER.</b> An event ended and Faro asked <em>Did you finish?</em> Tap <span class="tap">Yes</span>, <span class="tap">Partial</span> or <span class="tap">No</span>. You have ten minutes. After that it counts as a miss. You can change an answer for two minutes after giving it.</li>
+    <li><b>AWAITING YOUR ANSWER.</b> An event ended and Faro asked <em>Did you finish?</em> Tap <span class="tap">Yes</span>, <span class="tap">Partial</span> or <span class="tap">No</span>, or <span class="tap">Later</span> to set it aside until you close the day. There is no rush: an unanswered question waits for your end-of-day check, and only at 9:30 the next morning does it count as not done. You can change an answer for two minutes after giving it.</li>
     <li><b>TODAY'S PRIORITIES.</b> The day as a ranked list, A, B and C. See <a href="#priorities">section 8</a>.</li>
     <li><b>NEXT UP.</b> The rest of today's events. Tap one to open it. Tap its gear to change the category, mute it, send it to your VA, or edit, move or delete it. <span class="tap">+ Event</span> opens Google Calendar's own new-event screen with the next half hour filled in; save it there, and Faro shows it the moment you come back.</li>
     <li><b>Take today off.</b> Nothing is asked of you today. Answers already given stand. The sleep contract still counts. An all-day event called <em>Day off</em> or <em>Vacation</em> on your calendar does the same.</li>
@@ -122,12 +122,12 @@
     at 3:00 PM.</i> If nothing comes after it that day, it only says the task is ending.</p>
   <table>
     <tr><th>When</th><th>What you hear</th><th>Buttons on the lock screen</th></tr>
-    <tr><td>10 minutes before an event starts</td><td>Starts in ten minutes.</td><td>I am on it · Snooze 5</td></tr>
+    <tr><td>10 minutes before an event starts</td><td><i>Meeting with John</i> starts in 10 minutes. Ready?</td><td>I am on it · Snooze 5</td></tr>
     <tr><td>11 and 5 minutes before it ends</td><td>Start wrapping up. Then what comes next, by name.</td><td>Acknowledged</td></tr>
-    <tr><td>3 minutes after it ends</td><td>Did you finish?</td><td>Yes · Partial · No</td></tr>
+    <tr><td>3 minutes after it ends</td><td>Did you finish <i>Meeting with John</i>?</td><td>Yes · Partial · No · Later today</td></tr>
     <tr><td>When you have to drive somewhere</td><td>Drive time with live traffic, and when to leave.</td><td>On my way</td></tr>
     <tr><td>A free half hour between tasks</td><td>Which project needs a check-in?</td><td>Acknowledged</td></tr>
-    <tr><td>Wind-down, lights out</td><td>Wind-down starts. Lights out now.</td><td>Lights out ✓</td></tr>
+    <tr><td>Wind-down time</td><td>Wind-down starts. 30 minutes to lights out. Close your day: what got done?</td><td>Lights out ✓</td></tr>
     <tr><td>Wake-up</td><td>Music only: a gentle rising melody. No talking.</td><td>I'm up ✓</td></tr>
     <tr><td>09:30 daily</td><td>Clarify. Today's must-dos: … Ten minutes.</td><td></td></tr>
     <tr><td>Up to three times a day, at times you choose</td><td>Check your calendar. What is on now, and what is next. Silent when nothing is on.</td><td></td></tr>
@@ -139,14 +139,13 @@
     Inside your silent hours the banner comes without the voice. Wind-down and wake-up always speak.
     Each goal can have its own lead time before the start, from 5 to 60 minutes.
   </p>
-  <p><b>With Faro closed.</b> A closed app cannot speak, so on the iPhone Faro keeps each upcoming notice as a
-    small sound file: the ring, then the notice by name, twice. The notification plays it, even with Faro swiped
-    away. With Faro open, it plays the same recording itself, so you hear one voice either way, and never two at once. Faro makes these files while it is open, for the next day and a half, so opening it once a day is enough.
-    A notice it has no file for yet plays a short phrase without the name instead (<i>Starts in ten minutes</i>),
-    in the same voice, twice. The iPhone plays
-    these through its ringer, so the silent switch mutes them; Faro left open in the background speaks through
-    the silent switch. <b>Settings → Voice → Names when Faro is closed</b> shows how many are ready and lets you
-    hear one.</p>
+  <p><b>One voice, open or closed.</b> A closed app cannot speak, so on the iPhone Faro keeps each upcoming
+    notice as a small recording: the ring, then the notice by name, twice. With Faro closed, the notification
+    plays it. With Faro open or in the background, Faro plays the same recording itself. So you hear one voice
+    either way, and never two at once. Faro makes these recordings while it is open, for the next day and a
+    half, so opening it once a day is enough. A notice it has no recording for yet plays a short phrase without
+    the name instead (<i>Starts in ten minutes</i>), in the same voice, twice.
+    <b>Settings → Voice → Names when Faro is closed</b> shows how many are ready and lets you hear one.</p>
   <p><b>Finished early?</b> Tap the task on Today and answer <b>Yes</b> as soon as it is done. Faro then says
     nothing more about that task: no wrap-up warning, and no second <i>Did you finish?</i>. The next task is
     reminded exactly as usual.</p>
@@ -172,7 +171,8 @@
   <ul>
     <li><b>Yes</b> adds one to the goal's streak.</li>
     <li><b>Partial</b> holds the streak. Three partials in a row reset it.</li>
-    <li><b>No</b>, or no answer within ten minutes, is a miss. Two misses in a row reset it.</li>
+    <li><b>No</b> is a miss. So is a question still unanswered at 9:30 the next morning. Two misses in a row reset it.</li>
+    <li><b>Delayed</b> and <b>Postponed</b> are not misses: plans change. Delayed is asked again when you close the day; Postponed is not counted.</li>
     <li><b>Shields 🛡️.</b> Every 5 in a row earns a shield (5, 10, 15 …), up to 3 held. When a streak would reset, a shield is spent instead and the streak keeps its count. Bedtime and wake-up earn shields too: 5 kept days, and a missed night spends one.</li>
     <li>Each goal has a reward ladder and a consequence ladder. Faro tells you which rung you reached.</li>
     <li>Name the person who holds you to a goal. In the weekly review, one tap texts them how the week went.</li>
@@ -182,7 +182,7 @@
   <p class="eyebrow" id="goals">6</p>
   <h2>Goals and routines</h2>
   <ol>
-    <li>GOALS tab → <span class="tap">+</span> (or <span class="tap">Create your first goal</span>).</li>
+    <li>GOALS tab → <span class="tap">＋ New</span> at the top (or <span class="tap">Create your first goal</span>).</li>
     <li>Give it a name, pick one of the seven areas of life, and write your <b>definition of enough</b>: the number that means the goal is met.</li>
     <li><b>ROUTINE.</b> Add the tasks that make the goal happen, each with a start and an end time. Choose the weekdays, or leave it as a one-off. Tap <span class="tap">Add to calendar</span> and each task becomes its own event in Google Calendar (a weekly series when days are chosen), in the goal's colour, so you can see at a glance which goal each block serves. From then on Faro reminds you, asks whether you finished, and the streak counts it.</li>
     <li><b>Where it happens:</b> <span class="tap">At home</span>, <span class="tap">At the office</span>, or <span class="tap">Flexible</span>. For a goal's events with no place on the calendar, Faro times the drive to your home or office address from wherever your previous appointment was, and tells you when to leave. Flexible uses each meeting's own place on the calendar. A place on the calendar always wins.</li>
@@ -250,7 +250,7 @@
     <li><b>After each event</b> Faro still asks <em>Did you finish?</em> Besides Yes, Partial and No you can answer
       <span class="tap">Delayed</span> (later today: Faro asks again when you close the day) or
       <span class="tap">Postponed</span> (moved to another day: not counted).</li>
-    <li><b>Not answering is no longer a miss after ten minutes.</b> The question waits for your end-of-day check, and
+    <li><b>Not answering is not a miss.</b> The question waits for your end-of-day check, and
       overnight. At 9:30 the next morning, an event still unanswered counts as not done.</li>
     <li><b>Tasks and to-dos</b> you did not finish simply stay for tomorrow.</li>
   </ul>
@@ -274,7 +274,7 @@
     <li>MONEY tab → <span class="tap">+ Upload a statement</span>. Download a CSV from your online banking first. PDF is not supported.</li>
     <li>Tap each uncategorized transaction and pick the area of life that paid for it. Faro learns the merchant.</li>
     <li>Read the screen: the six-month trend (tap a month), the runway (enter your cash on hand), spending by category, income by source, recurring commitments, and the subscriptions Faro found in your statements.</li>
-    <li><span class="tap">+ New savings goal</span> for a trip, a home, a car, or anything else. Record deposits as you make them.</li>
+    <li><span class="tap">＋ New</span> beside <b>SAVINGS GOALS</b> starts one for a trip, a home, a car, or anything else. Record deposits as you make them.</li>
     <li><span class="tap">Export for your accountant</span> gives a CSV of any range. The search box looks through every month.</li>
   </ol>
 
@@ -296,9 +296,11 @@
     <li><b>The sleep contract</b> — wind-down, lights out, wake-up.</li>
     <li><b>Calendar checks</b> — up to three times a day to be told what is next, each with its own ring. Leave a time blank to turn that check off.</li>
     <li><b>Voice</b> — on or off, test it, and your silent hours. Turning the voice off makes reminders text only.
-      Faro talks slowly and a little low, to sound calm. <b>How fast Faro talks</b> has three paces: Slower, Slow and Normal.
-      <b>Voice on this device</b> lets you pick between the voices your phone or browser has; tap one to hear it.
-      On an iPhone the warmest voices are a free download: iPhone Settings → Accessibility → Spoken Content → Voices → English → Ava → Premium.</li>
+      <b>Speak through silent mode</b> keeps Faro awake in the background so it speaks with the phone on silent.
+      <b>Test a real reminder</b> sends one in 20 seconds and says what would silence it.
+      <b>Names when Faro is closed</b> shows how many upcoming notices are recorded on the iPhone, and plays one.
+      <b>How fast Faro talks</b> (Slower, Slow, Normal) and <b>Voice on this device</b> are for anything Faro has no
+      recording for, and in a browser.</li>
     <li><b>Notifications</b> — on the phone, from the first Allow. In a browser, <b>Browser notifications</b> and <b>Send a test</b>.</li>
     <li><b>Default reminder lead</b>, <b>home</b> and <b>office</b> addresses, <b>theme</b> (system, light, dark).</li>
     <li><b>Account</b> — sign out, or delete the account. Deleting erases everything Faro holds about you, including its access to your Google Calendar.</li>
@@ -330,7 +332,8 @@
   <ul>
     <li><b>"Google Calendar disconnected."</b> Tap <span class="tap">Reconnect Google</span> on Today and finish the Google screens within five minutes.</li>
     <li><b>Sign-in fails with "state has expired".</b> The Google screens took longer than five minutes. Start the sign-in again.</li>
-    <li><b>"Already answered."</b> The prompt's ten minutes were up before the tap, so the miss had already been counted. The next prompt is a fresh start.</li>
+    <li><b>"Already answered."</b> It was answered from the lock screen or on another device. <b>"Counted as not done"</b> means no answer came by 9:30 the next morning. The next prompt is a fresh start.</li>
+    <li><b>No voice with the phone on silent.</b> Faro had been swiped away, so only the iPhone could play its sound, and the iPhone mutes that on silent. Open Faro and leave it in the background. See <i>Phone on silent, in a meeting</i> in <a href="#reminders">section 4</a>.</li>
     <li><b>A short phrase instead of the name, with Faro closed.</b> Faro keeps each upcoming notice on the iPhone as a sound file and makes them while it is open. Open Faro once after changing your calendar. <b>Settings → Voice → Names when Faro is closed</b> shows how many are ready.</li>
     <li><b>"NO CONNECTION" on Today.</b> You are seeing your day as it was last saved. Reading works; answers wait until you are back online, because each answer must reach Faro exactly once.</li>
     <li><b>An event is under the wrong goal.</b> Open it, tap the gear, tap the right category. Faro learns the title.</li>
